@@ -2,6 +2,9 @@
 
 set -ouex pipefail
 
+git clone https://codeberg.org/tarxf/first-run.git
+cd first-run && bash first.sh
+
 ### Install packages
 
 # Packages can be installed from any enabled yum repo on the image.
